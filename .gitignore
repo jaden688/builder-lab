@@ -1,0 +1,33 @@
+# Recovered WSL account state and local credentials
+.bash*
+.profile
+.motd_shown
+.landscape/
+.config/
+.local/
+.nv/
+.env
+TransformerLens/.env
+TransformerLens/.gitconfig
+TransformerLens/.claude/settings.json
+**/.venv/
+/session_history.json
+/launch-ladybird.sh
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Bare-metal build products (source and saved logs remain trackable)
+*.o
+frankenbuild/*.bin
+frankenbuild/*.iso
+frankenbuild/iso/
+jlbuild/*.bin
+jlbuild/*.iso
+jlbuild/iso/
+jlos/*.bin
+jlos/*.flat
+jlos/*.iso
+jlos/iso/

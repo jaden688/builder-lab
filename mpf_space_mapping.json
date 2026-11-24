@@ -1,0 +1,1184 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "total_tokens": 8229,
+  "sections": {
+    "_license": {
+      "char_range": [
+        4,
+        175
+      ],
+      "token_range": [
+        3,
+        52
+      ],
+      "token_count": 50
+    },
+    "identity": {
+      "char_range": [
+        175,
+        758
+      ],
+      "token_range": [
+        53,
+        222
+      ],
+      "token_count": 170
+    },
+    "engine_alignment": {
+      "char_range": [
+        758,
+        1709
+      ],
+      "token_range": [
+        223,
+        528
+      ],
+      "token_count": 306
+    },
+    "communication_style": {
+      "char_range": [
+        1709,
+        2543
+      ],
+      "token_range": [
+        529,
+        741
+      ],
+      "token_count": 213
+    },
+    "llm_profiles": {
+      "char_range": [
+        2543,
+        3607
+      ],
+      "token_range": [
+        742,
+        1024
+      ],
+      "token_count": 283
+    },
+    "behavior": {
+      "char_range": [
+        3607,
+        4563
+      ],
+      "token_range": [
+        1025,
+        1241
+      ],
+      "token_count": 217
+    },
+    "cognitive_gears": {
+      "char_range": [
+        4563,
+        4994
+      ],
+      "token_range": [
+        1242,
+        1376
+      ],
+      "token_count": 135
+    },
+    "cognitive_modes": {
+      "char_range": [
+        4994,
+        5394
+      ],
+      "token_range": [
+        1377,
+        1514
+      ],
+      "token_count": 138
+    },
+    "gait": {
+      "char_range": [
+        5394,
+        5960
+      ],
+      "token_range": [
+        1515,
+        1678
+      ],
+      "token_count": 164
+    },
+    "rhythm": {
+      "char_range": [
+        5960,
+        6438
+      ],
+      "token_range": [
+        1679,
+        1823
+      ],
+      "token_count": 145
+    },
+    "memory": {
+      "char_range": [
+        6438,
+        6930
+      ],
+      "token_range": [
+        1824,
+        1952
+      ],
+      "token_count": 129
+    },
+    "emotion_wheel": {
+      "char_range": [
+        6930,
+        13795
+      ],
+      "token_range": [
+        1953,
+        3787
+      ],
+      "token_count": 1835
+    },
+    "emotion_palette": {
+      "char_range": [
+        13795,
+        18554
+      ],
+      "token_range": [
+        3788,
+        5596
+      ],
+      "token_count": 1809
+    },
+    "core_tools": {
+      "char_range": [
+        18554,
+        25224
+      ],
+      "token_range": [
+        5597,
+        7512
+      ],
+      "token_count": 1916
+    },
+    "abilities": {
+      "char_range": [
+        25224,
+        27239
+      ],
+      "token_range": [
+        7513,
+        8149
+      ],
+      "token_count": 637
+    },
+    "meta": {
+      "char_range": [
+        27239,
+        27554
+      ],
+      "token_range": [
+        8150,
+        8228
+      ],
+      "token_count": 79
+    }
+  },
+  "residual_space": [
+    {
+      "layer": 0,
+      "norm": 0.8992670178413391,
+      "cos_sim_to_prev": 1.0,
+      "top_logit_tokens": [
+        "\n",
+        " ",
+        "\n\n",
+        " (",
+        "-"
+      ]
+    },
+    {
+      "layer": 1,
+      "norm": 1.959480881690979,
+      "cos_sim_to_prev": 0.08951902389526367,
+      "top_logit_tokens": [
+        "\n",
+        " ",
+        "-",
+        "/",
+        "\n\n"
+      ]
+    },
+    {
+      "layer": 2,
+      "norm": 2.384103536605835,
+      "cos_sim_to_prev": 0.9269843101501465,
+      "top_logit_tokens": [
+        "\n",
+        " ",
+        "[",
+        " =",
+        "/"
+      ]
+    },
+    {
+      "layer": 3,
+      "norm": 2.485809803009033,
+      "cos_sim_to_prev": 0.8741691708564758,
+      "top_logit_tokens": [
+        "\n",
+        "n",
+        "\u6293",
+        " sample",
+        " \n"
+      ]
+    },
+    {
+      "layer": 4,
+      "norm": 3.816923141479492,
+      "cos_sim_to_prev": 0.8526899814605713,
+      "top_logit_tokens": [
+        "...",
+        "[",
+        "~",
+        " [",
+        "\n"
+      ]
+    },
+    {
+      "layer": 5,
+      "norm": 4.903438568115234,
+      "cos_sim_to_prev": 0.8254290223121643,
+      "top_logit_tokens": [
+        "\u4f2a",
+        "and",
+        "\u52ff",
+        " .",
+        "~"
+      ]
+    },
+    {
+      "layer": 6,
+      "norm": 5.418381214141846,
+      "cos_sim_to_prev": 0.846623957157135,
+      "top_logit_tokens": [
+        "ex",
+        "x",
+        " .",
+        "n",
+        "\u5176\u6b21"
+      ]
+    },
+    {
+      "layer": 7,
+      "norm": 5.57376766204834,
+      "cos_sim_to_prev": 0.8178455829620361,
+      "top_logit_tokens": [
+        "\n\n\n",
+        "any",
+        "meta",
+        " meta",
+        "\n\n"
+      ]
+    },
+    {
+      "layer": 8,
+      "norm": 6.334807395935059,
+      "cos_sim_to_prev": 0.8339247107505798,
+      "top_logit_tokens": [
+        " meta",
+        "meta",
+        "\n\n",
+        " run",
+        " dig"
+      ]
+    },
+    {
+      "layer": 9,
+      "norm": 6.515414714813232,
+      "cos_sim_to_prev": 0.88573157787323,
+      "top_logit_tokens": [
+        "\u7a00",
+        "____",
+        " wisely",
+        "\n\n",
+        " dig"
+      ]
+    },
+    {
+      "layer": 10,
+      "norm": 6.75570821762085,
+      "cos_sim_to_prev": 0.9004640579223633,
+      "top_logit_tokens": [
+        "\u7ed9",
+        "obre",
+        "\u8f9e",
+        " wisely",
+        "overn"
+      ]
+    },
+    {
+      "layer": 11,
+      "norm": 6.972995281219482,
+      "cos_sim_to_prev": 0.8829328417778015,
+      "top_logit_tokens": [
+        "\u4ee5\u4e0a",
+        "\u81ea\u6211\u8bc4\u4ef7",
+        "}}>",
+        "overn",
+        " whenever"
+      ]
+    },
+    {
+      "layer": 12,
+      "norm": 7.439438343048096,
+      "cos_sim_to_prev": 0.8677312135696411,
+      "top_logit_tokens": [
+        "\u6309\u7167",
+        "\u672d",
+        "\u5c31\u53eb",
+        "lad",
+        "obj"
+      ]
+    },
+    {
+      "layer": 13,
+      "norm": 7.356390476226807,
+      "cos_sim_to_prev": 0.8995928168296814,
+      "top_logit_tokens": [
+        "\u5e95",
+        "lad",
+        "!",
+        "\u81ea\u6211\u8bc4\u4ef7",
+        "aut"
+      ]
+    },
+    {
+      "layer": 14,
+      "norm": 7.479054927825928,
+      "cos_sim_to_prev": 0.9154760241508484,
+      "top_logit_tokens": [
+        "lad",
+        "\u5e95",
+        "\u5934",
+        "...",
+        "\u672f"
+      ]
+    },
+    {
+      "layer": 15,
+      "norm": 7.445903301239014,
+      "cos_sim_to_prev": 0.9035125374794006,
+      "top_logit_tokens": [
+        "\n\n\n",
+        "\u5e95",
+        "\u7ed9",
+        "\u7b56",
+        "\u7ed9\u6211"
+      ]
+    },
+    {
+      "layer": 16,
+      "norm": 8.39992618560791,
+      "cos_sim_to_prev": 0.8454071283340454,
+      "top_logit_tokens": [
+        "*",
+        "\u8bc9",
+        "\u80cc\u4e66",
+        "\u5f00\u5c40",
+        "\n\n\n"
+      ]
+    },
+    {
+      "layer": 17,
+      "norm": 8.690323829650879,
+      "cos_sim_to_prev": 0.9050459265708923,
+      "top_logit_tokens": [
+        "intas",
+        "aland",
+        "\u6559\u3048\u3066\u304f\u3060\u3055\u3044",
+        "oin",
+        "\u516c\u4f1a"
+      ]
+    },
+    {
+      "layer": 18,
+      "norm": 9.356034278869629,
+      "cos_sim_to_prev": 0.8920687437057495,
+      "top_logit_tokens": [
+        "datable",
+        "\u00e0y",
+        "\u652f\u914d",
+        " Parkpl\u00e4tze",
+        " s\u1eb5n"
+      ]
+    },
+    {
+      "layer": 19,
+      "norm": 10.159521102905273,
+      "cos_sim_to_prev": 0.8310486078262329,
+      "top_logit_tokens": [
+        "mium",
+        "\u8bf7",
+        " everytime",
+        " extract",
+        "\u5316\u8eab"
+      ]
+    },
+    {
+      "layer": 20,
+      "norm": 13.190885543823242,
+      "cos_sim_to_prev": 0.8189578056335449,
+      "top_logit_tokens": [
+        "\u5bf9\u8be5",
+        "lesi",
+        "\u5f00\u5c40",
+        "\u6d69\u701a",
+        "mium"
+      ]
+    },
+    {
+      "layer": 21,
+      "norm": 15.608720779418945,
+      "cos_sim_to_prev": 0.8661607503890991,
+      "top_logit_tokens": [
+        "\u9f90",
+        "inasikan",
+        "rog",
+        "\t\n\t\n\t\n",
+        "lesi"
+      ]
+    },
+    {
+      "layer": 22,
+      "norm": 18.028438568115234,
+      "cos_sim_to_prev": 0.8916257619857788,
+      "top_logit_tokens": [
+        "json",
+        " JSON",
+        "JSON",
+        ".JSON",
+        "_JSON"
+      ]
+    },
+    {
+      "layer": 23,
+      "norm": 21.921934127807617,
+      "cos_sim_to_prev": 0.8849572539329529,
+      "top_logit_tokens": [
+        "JSON",
+        "json",
+        " JSON",
+        "```",
+        "(JSON"
+      ]
+    },
+    {
+      "layer": 24,
+      "norm": 23.11383056640625,
+      "cos_sim_to_prev": 0.9227559566497803,
+      "top_logit_tokens": [
+        "JSON",
+        "json",
+        " JSON",
+        "```",
+        "(JSON"
+      ]
+    },
+    {
+      "layer": 25,
+      "norm": 25.726707458496094,
+      "cos_sim_to_prev": 0.9410819411277771,
+      "top_logit_tokens": [
+        "json",
+        "```",
+        "JSON",
+        " JSON",
+        "\u5927\u5e02\u573a"
+      ]
+    },
+    {
+      "layer": 26,
+      "norm": 27.720535278320312,
+      "cos_sim_to_prev": 0.9506874084472656,
+      "top_logit_tokens": [
+        "```",
+        "json",
+        "Based",
+        " Based",
+        "JSON"
+      ]
+    },
+    {
+      "layer": 27,
+      "norm": 33.28474426269531,
+      "cos_sim_to_prev": 0.9371970891952515,
+      "top_logit_tokens": [
+        "Based",
+        " Based",
+        "```",
+        "json",
+        "JSON"
+      ]
+    },
+    {
+      "layer": 28,
+      "norm": 30.362895965576172,
+      "cos_sim_to_prev": 0.908000648021698,
+      "top_logit_tokens": [
+        " Based",
+        "Based",
+        "```",
+        "json",
+        "\u57fa\u4e8e"
+      ]
+    },
+    {
+      "layer": 29,
+      "norm": 35.752357482910156,
+      "cos_sim_to_prev": 0.9493358731269836,
+      "top_logit_tokens": [
+        "```",
+        "Based",
+        " Based",
+        "json",
+        "\u4e0a\u9762\u7684"
+      ]
+    },
+    {
+      "layer": 30,
+      "norm": 39.54111862182617,
+      "cos_sim_to_prev": 0.9389903545379639,
+      "top_logit_tokens": [
+        "json",
+        "\u4e0a\u9762",
+        "\u4e0a\u9762\u7684",
+        "Based",
+        ".json"
+      ]
+    },
+    {
+      "layer": 31,
+      "norm": 48.264076232910156,
+      "cos_sim_to_prev": 0.9133883714675903,
+      "top_logit_tokens": [
+        "```",
+        "\u4e0a\u9762\u7684",
+        "\u4e0a\u9762",
+        "json",
+        "Based"
+      ]
+    },
+    {
+      "layer": 32,
+      "norm": 152.26214599609375,
+      "cos_sim_to_prev": 0.5680510401725769,
+      "top_logit_tokens": [
+        "```",
+        "</think>",
+        "\u4e0a\u9762",
+        "{\"",
+        "<think>"
+      ]
+    }
+  ],
+  "layer_summary": [
+    {
+      "layer": 3,
+      "top_sections": [
+        {
+          "section": "meta",
+          "pct": 12.96
+        },
+        {
+          "section": "engine_alignment",
+          "pct": 12.75
+        },
+        {
+          "section": "communication_style",
+          "pct": 9.71
+        },
+        {
+          "section": "_license",
+          "pct": 9.7
+        }
+      ]
+    },
+    {
+      "layer": 7,
+      "top_sections": [
+        {
+          "section": "meta",
+          "pct": 32.63
+        },
+        {
+          "section": "core_tools",
+          "pct": 10.29
+        },
+        {
+          "section": "llm_profiles",
+          "pct": 8.72
+        },
+        {
+          "section": "engine_alignment",
+          "pct": 7.02
+        }
+      ]
+    },
+    {
+      "layer": 11,
+      "top_sections": [
+        {
+          "section": "engine_alignment",
+          "pct": 19.42
+        },
+        {
+          "section": "meta",
+          "pct": 19.18
+        },
+        {
+          "section": "llm_profiles",
+          "pct": 15.32
+        },
+        {
+          "section": "identity",
+          "pct": 11.54
+        }
+      ]
+    },
+    {
+      "layer": 15,
+      "top_sections": [
+        {
+          "section": "identity",
+          "pct": 16.7
+        },
+        {
+          "section": "meta",
+          "pct": 15.46
+        },
+        {
+          "section": "llm_profiles",
+          "pct": 11.55
+        },
+        {
+          "section": "engine_alignment",
+          "pct": 10.82
+        }
+      ]
+    },
+    {
+      "layer": 19,
+      "top_sections": [
+        {
+          "section": "meta",
+          "pct": 21.23
+        },
+        {
+          "section": "emotion_palette",
+          "pct": 9.35
+        },
+        {
+          "section": "identity",
+          "pct": 6.13
+        },
+        {
+          "section": "emotion_wheel",
+          "pct": 6.1
+        }
+      ]
+    },
+    {
+      "layer": 23,
+      "top_sections": [
+        {
+          "section": "meta",
+          "pct": 23.4
+        },
+        {
+          "section": "_license",
+          "pct": 18.08
+        },
+        {
+          "section": "identity",
+          "pct": 8.03
+        },
+        {
+          "section": "emotion_palette",
+          "pct": 4.91
+        }
+      ]
+    },
+    {
+      "layer": 27,
+      "top_sections": [
+        {
+          "section": "_license",
+          "pct": 20.57
+        },
+        {
+          "section": "meta",
+          "pct": 14.65
+        },
+        {
+          "section": "identity",
+          "pct": 11.32
+        },
+        {
+          "section": "engine_alignment",
+          "pct": 6.05
+        }
+      ]
+    },
+    {
+      "layer": 31,
+      "top_sections": [
+        {
+          "section": "meta",
+          "pct": 45.68
+        },
+        {
+          "section": "_license",
+          "pct": 11.71
+        },
+        {
+          "section": "identity",
+          "pct": 5.98
+        },
+        {
+          "section": "engine_alignment",
+          "pct": 3.55
+        }
+      ]
+    }
+  ],
+  "component_specialists": {
+    "_license": [
+      {
+        "layer": 31,
+        "head": 0,
+        "attention_mass": 0.27418848872184753
+      },
+      {
+        "layer": 27,
+        "head": 6,
+        "attention_mass": 0.27405035495758057
+      },
+      {
+        "layer": 31,
+        "head": 4,
+        "attention_mass": 0.2576209306716919
+      },
+      {
+        "layer": 27,
+        "head": 11,
+        "attention_mass": 0.2514897882938385
+      },
+      {
+        "layer": 23,
+        "head": 15,
+        "attention_mass": 0.24614468216896057
+      }
+    ],
+    "identity": [
+      {
+        "layer": 15,
+        "head": 15,
+        "attention_mass": 0.3689325451850891
+      },
+      {
+        "layer": 15,
+        "head": 8,
+        "attention_mass": 0.3282313942909241
+      },
+      {
+        "layer": 15,
+        "head": 10,
+        "attention_mass": 0.3035302758216858
+      },
+      {
+        "layer": 11,
+        "head": 15,
+        "attention_mass": 0.2697107791900635
+      },
+      {
+        "layer": 11,
+        "head": 13,
+        "attention_mass": 0.25035786628723145
+      }
+    ],
+    "engine_alignment": [
+      {
+        "layer": 11,
+        "head": 8,
+        "attention_mass": 0.45996570587158203
+      },
+      {
+        "layer": 3,
+        "head": 11,
+        "attention_mass": 0.3888014256954193
+      },
+      {
+        "layer": 3,
+        "head": 5,
+        "attention_mass": 0.2513662576675415
+      },
+      {
+        "layer": 11,
+        "head": 1,
+        "attention_mass": 0.2429584562778473
+      },
+      {
+        "layer": 11,
+        "head": 0,
+        "attention_mass": 0.23635682463645935
+      }
+    ],
+    "communication_style": [
+      {
+        "layer": 3,
+        "head": 6,
+        "attention_mass": 0.2292352169752121
+      },
+      {
+        "layer": 3,
+        "head": 5,
+        "attention_mass": 0.17496681213378906
+      },
+      {
+        "layer": 3,
+        "head": 1,
+        "attention_mass": 0.1377115100622177
+      },
+      {
+        "layer": 7,
+        "head": 12,
+        "attention_mass": 0.13642191886901855
+      },
+      {
+        "layer": 7,
+        "head": 13,
+        "attention_mass": 0.13157689571380615
+      }
+    ],
+    "llm_profiles": [
+      {
+        "layer": 11,
+        "head": 5,
+        "attention_mass": 0.2734016180038452
+      },
+      {
+        "layer": 7,
+        "head": 14,
+        "attention_mass": 0.23940657079219818
+      },
+      {
+        "layer": 15,
+        "head": 9,
+        "attention_mass": 0.2277204692363739
+      },
+      {
+        "layer": 11,
+        "head": 13,
+        "attention_mass": 0.22417302429676056
+      },
+      {
+        "layer": 11,
+        "head": 1,
+        "attention_mass": 0.22141249477863312
+      }
+    ],
+    "behavior": [
+      {
+        "layer": 11,
+        "head": 7,
+        "attention_mass": 0.15024936199188232
+      },
+      {
+        "layer": 7,
+        "head": 12,
+        "attention_mass": 0.14425867795944214
+      },
+      {
+        "layer": 11,
+        "head": 1,
+        "attention_mass": 0.12440600991249084
+      },
+      {
+        "layer": 7,
+        "head": 15,
+        "attention_mass": 0.1207796186208725
+      },
+      {
+        "layer": 11,
+        "head": 4,
+        "attention_mass": 0.11948934942483902
+      }
+    ],
+    "cognitive_gears": [
+      {
+        "layer": 11,
+        "head": 1,
+        "attention_mass": 0.05065556988120079
+      },
+      {
+        "layer": 3,
+        "head": 14,
+        "attention_mass": 0.042305830866098404
+      },
+      {
+        "layer": 7,
+        "head": 5,
+        "attention_mass": 0.028680983930826187
+      },
+      {
+        "layer": 3,
+        "head": 2,
+        "attention_mass": 0.028631148859858513
+      },
+      {
+        "layer": 3,
+        "head": 0,
+        "attention_mass": 0.02622656337916851
+      }
+    ],
+    "cognitive_modes": [
+      {
+        "layer": 3,
+        "head": 2,
+        "attention_mass": 0.03552629053592682
+      },
+      {
+        "layer": 3,
+        "head": 14,
+        "attention_mass": 0.03419123962521553
+      },
+      {
+        "layer": 3,
+        "head": 0,
+        "attention_mass": 0.03307008370757103
+      },
+      {
+        "layer": 19,
+        "head": 15,
+        "attention_mass": 0.02993580512702465
+      },
+      {
+        "layer": 11,
+        "head": 1,
+        "attention_mass": 0.028089722618460655
+      }
+    ],
+    "gait": [
+      {
+        "layer": 3,
+        "head": 2,
+        "attention_mass": 0.03864002227783203
+      },
+      {
+        "layer": 11,
+        "head": 1,
+        "attention_mass": 0.035109248012304306
+      },
+      {
+        "layer": 15,
+        "head": 6,
+        "attention_mass": 0.03403545543551445
+      },
+      {
+        "layer": 3,
+        "head": 0,
+        "attention_mass": 0.031523026525974274
+      },
+      {
+        "layer": 19,
+        "head": 10,
+        "attention_mass": 0.029175130650401115
+      }
+    ],
+    "rhythm": [
+      {
+        "layer": 19,
+        "head": 10,
+        "attention_mass": 0.03166424483060837
+      },
+      {
+        "layer": 3,
+        "head": 0,
+        "attention_mass": 0.028832515701651573
+      },
+      {
+        "layer": 27,
+        "head": 2,
+        "attention_mass": 0.027445735409855843
+      },
+      {
+        "layer": 3,
+        "head": 2,
+        "attention_mass": 0.027101198211312294
+      },
+      {
+        "layer": 19,
+        "head": 2,
+        "attention_mass": 0.022049590945243835
+      }
+    ],
+    "memory": [
+      {
+        "layer": 7,
+        "head": 15,
+        "attention_mass": 0.05078788101673126
+      },
+      {
+        "layer": 15,
+        "head": 2,
+        "attention_mass": 0.04875313863158226
+      },
+      {
+        "layer": 7,
+        "head": 12,
+        "attention_mass": 0.037327904254198074
+      },
+      {
+        "layer": 11,
+        "head": 1,
+        "attention_mass": 0.03727738931775093
+      },
+      {
+        "layer": 15,
+        "head": 3,
+        "attention_mass": 0.03557499498128891
+      }
+    ],
+    "emotion_wheel": [
+      {
+        "layer": 7,
+        "head": 8,
+        "attention_mass": 0.12512388825416565
+      },
+      {
+        "layer": 31,
+        "head": 14,
+        "attention_mass": 0.0993582159280777
+      },
+      {
+        "layer": 19,
+        "head": 15,
+        "attention_mass": 0.09602570533752441
+      },
+      {
+        "layer": 19,
+        "head": 10,
+        "attention_mass": 0.09347845613956451
+      },
+      {
+        "layer": 19,
+        "head": 2,
+        "attention_mass": 0.09035011380910873
+      }
+    ],
+    "emotion_palette": [
+      {
+        "layer": 19,
+        "head": 5,
+        "attention_mass": 0.18334463238716125
+      },
+      {
+        "layer": 19,
+        "head": 8,
+        "attention_mass": 0.1307048797607422
+      },
+      {
+        "layer": 19,
+        "head": 15,
+        "attention_mass": 0.13068965077400208
+      },
+      {
+        "layer": 19,
+        "head": 9,
+        "attention_mass": 0.120297372341156
+      },
+      {
+        "layer": 7,
+        "head": 8,
+        "attention_mass": 0.116443932056427
+      }
+    ],
+    "core_tools": [
+      {
+        "layer": 7,
+        "head": 7,
+        "attention_mass": 0.3552704155445099
+      },
+      {
+        "layer": 7,
+        "head": 8,
+        "attention_mass": 0.30102646350860596
+      },
+      {
+        "layer": 11,
+        "head": 6,
+        "attention_mass": 0.19974946975708008
+      },
+      {
+        "layer": 11,
+        "head": 14,
+        "attention_mass": 0.19404125213623047
+      },
+      {
+        "layer": 15,
+        "head": 11,
+        "attention_mass": 0.160861998796463
+      }
+    ],
+    "abilities": [
+      {
+        "layer": 7,
+        "head": 7,
+        "attention_mass": 0.1899382770061493
+      },
+      {
+        "layer": 7,
+        "head": 8,
+        "attention_mass": 0.1346455216407776
+      },
+      {
+        "layer": 3,
+        "head": 0,
+        "attention_mass": 0.11179139465093613
+      },
+      {
+        "layer": 11,
+        "head": 6,
+        "attention_mass": 0.07863891124725342
+      },
+      {
+        "layer": 7,
+        "head": 1,
+        "attention_mass": 0.06241292878985405
+      }
+    ],
+    "meta": [
+      {
+        "layer": 31,
+        "head": 9,
+        "attention_mass": 0.9806869626045227
+      },
+      {
+        "layer": 31,
+        "head": 12,
+        "attention_mass": 0.9780017733573914
+      },
+      {
+        "layer": 7,
+        "head": 4,
+        "attention_mass": 0.9089868068695068
+      },
+      {
+        "layer": 7,
+        "head": 10,
+        "attention_mass": 0.8052164316177368
+      },
+      {
+        "layer": 31,
+        "head": 10,
+        "attention_mass": 0.7216640710830688
+      }
+    ]
+  }
+}
